@@ -1,0 +1,7 @@
+tensorflow>=2.10
+opencv-python
+pyserial
+numpy
+matplotlib
+Pillow
+scikit-learn
